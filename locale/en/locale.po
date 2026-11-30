@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "plugins.generic.deleteAllGalleys.displayName"
+msgstr "Delete All Galleys"
+
+msgid "plugins.generic.deleteAllGalleys.description"
+msgstr "Adds an action to the galleys grid to delete all of them at once with a single click."
+
+msgid "plugins.generic.deleteAllGalleys.deleteAll"
+msgstr "Delete all galleys"
+
+msgid "plugins.generic.deleteAllGalleys.confirmDeleteAll"
+msgstr "Are you sure you want to delete all galleys for this publication? The associated files will also be removed. This action cannot be undone."

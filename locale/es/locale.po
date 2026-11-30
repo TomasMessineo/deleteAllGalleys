@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "plugins.generic.deleteAllGalleys.displayName"
+msgstr "Eliminar Todas las Galeradas"
+
+msgid "plugins.generic.deleteAllGalleys.description"
+msgstr "Agrega una acción en la sección de galeradas para eliminarlas todas de forma masiva con un solo clic."
+
+msgid "plugins.generic.deleteAllGalleys.deleteAll"
+msgstr "Eliminar todas las galeradas"
+
+msgid "plugins.generic.deleteAllGalleys.confirmDeleteAll"
+msgstr "¿Está seguro de que desea eliminar todas las galeradas de esta publicación? Los archivos asociados también serán eliminados. Esta acción no se puede deshacer."
